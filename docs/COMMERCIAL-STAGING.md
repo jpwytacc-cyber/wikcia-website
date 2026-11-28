@@ -1,0 +1,3 @@
+# Commercial staging
+
+The existing Studio offers remain visible while the new subscription flag is off. Set VITE_WIKCIA_COMMERCIAL_VISIBLE=true only after release acceptance; rebuild to expose the new quotation-only packages. The subscription mode replaces the old lifetime hero, pricing cards, FAQ and reseller calculator on their existing surfaces. The founding campaign remains a controlled manual offer. All checkout and customer billing are owned by Wikcia One; never insert Stripe test URLs or secret keys into this Vite application. No live purchase or activation. Preserve existing lifetime agreements and open-source rights. Review remaining commercial copy and all tests before activating.
